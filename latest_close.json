@@ -2,7 +2,7 @@
   "schema_version": 1,
   "report_type": "close",
   "trade_date": "2026-12-08",
-  "generated_at_beijing": "2026-12-08T15:10:00.595781+08:00",
+  "generated_at_beijing": "2026-12-08T19:20:49.939689+08:00",
   "instruments": [
     {
       "code": "510880",
@@ -13,7 +13,7 @@
       "volume_hands": 1524789.0,
       "turnover_cny": 522646420.0,
       "trade_date": "2026-12-08",
-      "market_time_beijing": "2026-12-08T15:09:52+08:00",
+      "market_time_beijing": "2026-12-08T16:14:49+08:00",
       "source": "腾讯证券",
       "data_type": "场内行情",
       "indicator": {
@@ -33,8 +33,8 @@
       "volume_hands": 10895050.0,
       "turnover_cny": 983834281.0,
       "trade_date": "2026-12-08",
-      "market_time_beijing": "2026-12-08T15:10:01+08:00",
-      "source": "东方财富",
+      "market_time_beijing": "2026-12-08T16:14:53+08:00",
+      "source": "腾讯证券",
       "data_type": "场内行情",
       "indicator": {
         "name": "BOLL(20,2)",
