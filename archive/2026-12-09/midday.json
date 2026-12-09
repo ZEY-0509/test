@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "report_type": "midday",
+  "trade_date": "2026-12-09",
+  "generated_at_beijing": "2026-12-09T11:35:04.176841+08:00",
+  "instruments": [
+    {
+      "code": "510880",
+      "name": "红利ETF",
+      "price": 3.429,
+      "previous_close": 3.43,
+      "change_percent": -0.03,
+      "volume_hands": 795175.0,
+      "turnover_cny": 272072265.0,
+      "trade_date": "2026-12-09",
+      "market_time_beijing": "2026-12-09T11:34:39+08:00",
+      "source": "东方财富",
+      "data_type": "场内行情",
+      "indicator": {
+        "name": "Wilder RSI(14)",
+        "value": 55.39510090609565,
+        "period": 14
+      },
+      "reliable": true,
+      "unreliable_reason": ""
+    },
+    {
+      "code": "512800",
+      "name": "银行ETF",
+      "price": 0.901,
+      "previous_close": 0.9,
+      "change_percent": 0.11,
+      "volume_hands": 7027587.0,
+      "turnover_cny": 629614985.0,
+      "trade_date": "2026-12-09",
+      "market_time_beijing": "2026-12-09T11:34:47+08:00",
+      "source": "东方财富",
+      "data_type": "场内行情",
+      "indicator": {
+        "name": "BOLL(20,2)",
+        "value": 0.9099499999999999,
+        "middle": 0.9099499999999999,
+        "upper": 0.9310163238368728,
+        "lower": 0.888883676163127,
+        "stddev": "population"
+      },
+      "reliable": true,
+      "unreliable_reason": ""
+    }
+  ]
+}
